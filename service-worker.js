@@ -1,8 +1,9 @@
 // 僅供「加入主畫面」安裝需求使用：network-first + 同源快取備援。
-const CACHE_NAME = 'bird-atlas-shell-v3';
+const CACHE_NAME = 'bird-atlas-shell-v4';
 const SHELL_FILES = [
   './',
   './index.html',
+  './feedback.js',
   './manual.html',
   './data.js',
   './scene.js',
